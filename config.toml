@@ -1,0 +1,21 @@
+# 디자인·보안 설정
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#F5F6F8"
+secondaryBackgroundColor = "#EEF1F5"
+textColor = "#1B1F24"
+
+[browser]
+# 내 컴퓨터에서 실행할 때 사용 통계를 보내지 않음
+# (Streamlit Community Cloud에서는 이 값이 true로 고정됨 — 공식 문서 'Status and limitations')
+gatherUsageStats = false
+
+[client]
+# (Community Cloud는 showErrorDetails=false를 강제함) 학생 화면에 코드 오류 세부 내용과 개발자 메뉴를 보이지 않음
+showErrorDetails = false
+toolbarMode = "viewer"
+
+[server]
+# 업로드 파일 크기 제한(MB): 학습 기록 파일만 올림
+maxUploadSize = 2
